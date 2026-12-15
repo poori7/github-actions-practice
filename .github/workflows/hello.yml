@@ -10,3 +10,6 @@ jobs:
     steps:
       - name: Print Hello Message
         run: echo "Hello! My first GitHub Action is working."
+
+      - name: Second Step
+        run: echo "I can create GitHub Actions workflows"
